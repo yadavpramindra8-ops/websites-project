@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMart</title>
+  <link rel="stylesheet" href="product.css">
+ 
+
+
+</head>
+
+<body>
+
+
+
+
+
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 25px;
+      padding: 40px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+    }
+
+    .product-card h3 {
+      margin: 15px 0 5px;
+      font-size: 22px;
+    }
+
+    .product-card p {
+      color: #666;
+      font-size: 14px;
+      padding: 0 15px;
+    }
+
+    .price {
+      margin-top: 8px;
+      text-align: center;
+    }
+
+    .oldprice {
+      color: #999;
+      text-decoration: line-through;
+      margin-right: 8px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .newprice {
+      color: #000000;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      margin-left: 180px;
+      font-weight: bold;
+
+    }
+
+    .product-card button {
+      margin-bottom: 20px;
+      padding: 12px 25px;
+      border: none;
+      background: linear-gradient(135deg, #2e7d32, #43a047);
+      color: white;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      margin-top: 35px;
+    }
+
+    .product-card button:hover {
+      background: linear-gradient(135deg, #5e311b, #7d502e);
+    }
+  </style>
+  </head>
+
+  <body>
+
+    <!--Starting of Header Tag-->
+    <header>
+      <!--Starting of Navigation Tag/ navigation bar-->
+      <nav>
+        <!--Website Logo-->
+        <div class="logo">
+          <a href="../Home.html"><img src="/img/Screenshot_2026-01-09_205510-removebg-preview.png" alt="Ecomart Logo"
+              height="100%"></a>
+        </div>
+
+        <!--Navigation Links/start of unordered list-->
+        <div class="Nav_Links">
+          <ul>
+            <!--Home page link-->
+            <li><a href="../Home.html">Home</a></li>
+
+            <!--Blog page link-->
+            <li><a href="./Blogs.html">Blogs</a></li>
+
+            <!--Products page link-->
+            <li><a href="./Products.html">Products</a></li>
+
+            <!--Research page link-->
+            <li><a href="./Research.html">Research</a></li>
+
+            <!--About Us page link-->
+            <li><a href="./About_Us.html">About Us</a></li>
+
+            <!--Contact link-->
+            <li><a href="./Contact.html">Contact</a></li>
+
+
+
+
+
+          </ul>
+        </div>
+        <!--End of unordered list-->
+      </nav>
+      <!--End of Navigation bar-->
+    </header>
+    <!--End of Header-->
+    <!--start of the page-->
+
+
+
+
+
+    <div class="product-title" style="background-color: #FFE2AF;padding:30px; text-align: center;">
+      <h1>Product Features</h1>
+      <p>Eco-friendly, sustainable, and designed for a better future</p>
+    </div>
+
+
+
+    <div class="products">
+      <div class="product-card">
+        <a href="./product/p1.html"><img src="./img/bamboo.jpg" alt="Bamboo Comb"></a>
+        <h3>Bamboo Comb</h3>
+        <p>Healthy and chemical-free rice.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.200</span>
+          <span class="newprice">RS.150</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 4.8/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <a href="/product/p2.html"><img src="./img/plantable.webp" alt="PlanTable Pencils"></a>
+        <h3>PlanTable Pencils</h3>
+        <p>Pen Table Pencil Holder stylish,durable, and perfect for organizing your study or office desk.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.200</span>
+          <span class="newprice">RS.150</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 4.4/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <a href="product/p3.html"><img src="./img/toothbrush.jpg" alt="Bio Degradable ToothBrushes"></a>
+        <h3>Bio Degradable ToothBrushes</h3>
+        <p>Pure natural honey.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.300</span>
+          <span class="newprice">RS.120</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 3.6/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <a href="product/p4.html"><img src="./img/resuable kitchen.jpg" alt="Reuseable Kitchen Towels"></a>
+        <h3>Reuseable Kitchen Towels</h3>
+        <p>Farm fresh green vegetables.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.250</span>
+          <span class="newprice">RS.100</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 4.1/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <a href="product/p5.html"><img src="./img/choopingboard.jpg" alt="Bio Degradable Chopping Boards"></a>
+        <h3>Bio Degradable Chopping Boards</h3>
+        <p>Farm fresh green vegetables.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.360</span>
+          <span class="newprice">RS.175</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 4.5/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <a href="#"><img src="./img/Ceramic Utensils.jpg" alt="Ceramic Utensils"></a>
+        <h3>Ceramic Utensils</h3>
+        <p>Farm fresh green vegetables.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.400</span>
+          <span class="newprice">RS.180</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 4.9/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <a href="/product/p2.html"><img src="./img/resusable bamboo.jpg" alt="Reusable Bamboo Straw Set"></a>
+        <h3>Reusable Bamboo Straw Set</h3>
+        <p>Farm fresh green vegetables.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.185</span>
+          <span class="newprice">RS.140</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 4.6/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <a href="/product/p2.html"><img src="./img/organic ctton plain.jpg" alt="Organic Cotton Grocery Bags"></a>
+        <h3>Organic Cotton Grocery Bags</h3>
+        <p>Farm fresh green vegetables.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.350</span>
+          <span class="newprice">RS.150</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 3.9/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <a href="/product/p2.html"><img src="./img/compostable trash bag.webp" alt="Compostable Trash Bags"></a>
+        <h3>Compostable Trash Bags</h3>
+        <p>Farm fresh green vegetables.</p>
+        <div class="price">
+          <span style="font-weight: bold;">Price: </span>
+          <span class="oldprice"> RS.260</span>
+          <span class="newprice">RS.130</span>
+        </div>
+        <div class="rating">
+          <span>Rating: 4.1/5</span>
+        </div>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+
+
+    <!--Footer-->
+    <footer>
+      <div class="Footer">
+        <div class="Information_container">
+          <h4>INFORMATION</h4>
+          <a href="Home.html">
+            <h6>Home</h6>
+          </a>
+          <a href="product.html">
+            <h6>Product</h6>
+          </a>
+          <a href="blog.html">
+            <h6>Blog</h6>
+          </a>
+          <a href="aboutus.html">
+            <h6>About Us</h6>
+          </a>
+
+          <a href="contact.html">
+            <h6>Contact Us</h6>
+          </a>
+
+        </div>
+        <div class="Service_container">
+          <h4>OUR SERVICE</h4>
+          <div>
+            <a href="privacy.html">
+              <h6>Privacy Policy</h6>
+            </a>
+            <a href="sale.html">
+              <h6>Terms of Sale</h6>
+            </a>
+            <a href="return.html">
+              <h6>Return & Exchange</h6>
+            </a>
+            <a href="faq.html">
+              <h6>F.A.Q</h6>
+            </a>
+          </div>
+        </div>
+        <div class="newsletter_container">
+          <h3><u>Newsletter</u></h3>
+          <p>Subscribe to our newsletter to get the latest updates!!</p>
+          <div class="images_social_links">
+            <a href="https://www.instagram.com/ecomart.np?igsh=N2V1enNlZHg2NTR2&utm_source=qr"><img
+                src="/img/download.jpg" alt="instagram icon"></a>
+          </div>
+        </div>
+
+        <div class="Payment_container">
+          <h4>We accept online playment to:</h4>
+          <div class="images_payment">
+            
+            <img src="/img/esewa_logo2-removebg-preview.png" alt="eSewa logo" width="80px" height="80px">
+            <img src="/img/Khalti_Digital_Wallet_Logo.png-removebg-preview.png" alt="khalti logo" width="80px" height="80px">
+          </div>
+        </div>
+      </div>
+      <!-- copy right-->
+      <div>
+        <hr>
+        <p style="text-align: center;">&copy; 2026 Ecomart, The Art of Sustainability.All Rights Reserved</p>
+      </div>
+    </footer>
+    <!--End of Footer-->
+
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    // Select all Add to Cart buttons
+    const buttons = document.querySelectorAll('.product-card button');
+    
+    console.log("Found buttons:", buttons.length); 
+    
+    buttons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log("Button clicked!"); 
+            
+            // Create overlay
+            const overlay = document.createElement('div');
+            overlay.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0,0,0,0.5);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                z-index: 9999;
+            `;
+            
+            // Create popup
+            const popup = document.createElement('div');
+            popup.style.cssText = `
+                background: white;
+                padding: 30px;
+                border-radius: 10px;
+                text-align: center;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+                max-width: 400px;
+                width: 90%;
+            `;
+            
+            popup.innerHTML = `
+                <h3 style="color: #2e7d32; margin-bottom: 15px;">Successfully Added to Cart!</h3>
+                
+                <button id="popupOk" style="
+                    background: #2e7d32;
+                    color: white;
+                    border: none;
+                    padding: 10px 25px;
+                    border-radius: 5px;
+                    cursor: pointer;
+                    font-size: 16px;
+                ">OK</button>
+            `;
+            
+            overlay.appendChild(popup);
+            document.body.appendChild(overlay);
+            
+            // Add click event to OK button
+            document.getElementById('popupOk').addEventListener('click', function() {
+                document.body.removeChild(overlay);
+            });
+            
+            // Close on overlay click
+            overlay.addEventListener('click', function(event) {
+                if (event.target === overlay) {
+                    document.body.removeChild(overlay);
+                }
+            });
+            
+            // Close on Escape key
+            document.addEventListener('keydown', function escHandler(e) {
+                if (e.key === 'Escape') {
+                    document.body.removeChild(overlay);
+                    document.removeEventListener('keydown', escHandler);
+                }
+            });
+        });
+    });
+});
+</script>
+
+
+   
+  </body>
+
+</html>

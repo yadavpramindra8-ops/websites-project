@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.product-container {
+  max-width: 1200px;
+  width: 100%;
+  background: #fff;
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+.product-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* DETAILS */
+.product-details {
+  flex: 1;
+}
+
+.product-title {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 24px;
+  color: green;
+  margin-bottom: 10px;
+}
+
+.rating {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.product-description {
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* BULLET DESCRIPTION */
+.description-list {
+  margin-bottom: 25px;
+}
+
+.description-list h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.description-list ul {
+  padding-left: 20px;
+}
+
+.description-list li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: #444;
+}
+
+/* SPECIFICATIONS */
+.product-specs h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e5e5e5;
+  padding-bottom: 8px;
+}
+
+.spec-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.spec-label {
+  font-weight: bold;
+  color: #333;
+}
+
+.spec-value {
+  color: #555;
+  line-height: 1.4;
+}
+
+/* BUTTON */
+.buy-btn {
+  margin-top: 25px;
+  margin-left: 90px;
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.buy-btn:hover {
+  background-color: darkgreen;
+}
+
